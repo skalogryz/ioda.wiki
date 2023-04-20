@@ -1,1 +1,1 @@
-The configuration file follow each database file. The name of the config file should be %dbname%.config and be located at the same directory.
+The configuration file follow each database file. The name of the config file should be ''%dbname%.config'' and be located at the same directory.
