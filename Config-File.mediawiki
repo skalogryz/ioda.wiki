@@ -6,3 +6,47 @@ The configuration file follow each database file. The name of the config file sh
 :*1 - read-only mode 
 :*2 - read-only no caching
 :openMode is not specified "undefined" (read-only) mode is used.
+==Sample==
+ // this expression at the beginning of a path is truncated
+ basePath=
+ 
+ // 0: No duplicate handling: repeaters are indexed
+ // 1: Articles with the same file name are only indexed once, duplicates are concatenated with it 
+ // 2: Duplicates are ignored during a run (-a), 
+ // 3: constantly ignored
+ doubletten=0
+ 
+ // 0 ReadWriteDB, 1 ReadOnlyDB, 2 OldDB (readonly)
+ openMode=0
+ 
+ // Determination of the speculation algorithm of the number of words to be expected when archiving
+ // -2 by archiving date (day of year for annual databases)
+ // -1 according to the serial number of the file per archiving run (daily run and one-time databases)
+ //  0 Default
+ //  1 bis 4 manual values
+ occMapMode=0
+ 
+ // 10: 10-Byte-Records as file | -10: also in memory | 12/-12: 12 byte rec. | 8/-8: 8 byte rec.
+ useBigOccList=8
+ // occCapacity=192000000
+ // occGrowSize= 10000000
+
+ // Keep B-tree in memory (only recommended for archiving)
+ useMemBtree=0
+ // btreeCapacity=60000000
+ // btreeGrowSize= 4096000
+
+ // Filereferenz-Liste im Speicher halten (nur für Archivierung empfehlenswert)
+ useFileRef=0
+ 
+ // All deleted entries are reusable (otherwise only a small part)
+ enableRecycling=0
+ 
+ // archive temporary file, empty on Linux => use pipe
+ tmpFile=
+ 
+ // Archive filter program, empty for the standard "arcfilter" in the bin directory
+ execProg=
+ 
+ // Translation table UTF8 => ISO-8859-XX
+ charsettable=
