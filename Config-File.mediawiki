@@ -1,1 +1,8 @@
 The configuration file follow each database file. The name of the config file should be ''%dbname%.config'' and be located at the same directory.
+
+==Configuations==
+* openMode - the open mode for the database. The following options should be used:
+:*0 - read/write mode,
+:*1 - read-only mode 
+:*2 - read-only no caching
+:openMode is not specified "undefined" (read-only) mode is used.
