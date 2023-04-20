@@ -1,4 +1,5 @@
 The configuration file follow each database file. The name of the config file should be ''%dbname%.config'' and be located at the same directory.
+If file is missing the result with error out with "600"
 
 ==Configuations==
 * openMode - the open mode for the database. The following options should be used:
