@@ -6,7 +6,6 @@ If file is missing the result with error out with "600"
 :*0 - read/write mode,
 :*1 - read-only mode 
 :*2 - read-only no caching
-:openMode is not specified "undefined" (read-only) mode is used.
 ==Sample==
  // this expression at the beginning of a path is truncated
  basePath=
