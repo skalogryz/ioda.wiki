@@ -30,12 +30,12 @@ The configuration file follow each database file. The name of the config file sh
  useBigOccList=8
  // occCapacity=192000000
  // occGrowSize= 10000000
-
+ 
  // Keep B-tree in memory (only recommended for archiving)
  useMemBtree=0
  // btreeCapacity=60000000
  // btreeGrowSize= 4096000
-
+ 
  // Filereferenz-Liste im Speicher halten (nur für Archivierung empfehlenswert)
  useFileRef=0
  
