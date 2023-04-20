@@ -6,6 +6,10 @@ If file is missing the result with error out with "600"
 :*0 - read/write mode,
 :*1 - read-only mode 
 :*2 - read-only no caching
+* useFileRef - indicates if file-reference (by name) is used for the index
+:* 0 - file references are NOT used and thus supplied file-ref would be ignored. Instead ID MUST-BE provided
+:* 1 - file references would be used (for each file an ID would be generated automatically) and an additional .REF file will be generated
+:* 2 - file references would be used, but names would also be kept in memory cache.
 ==Sample==
  // this expression at the beginning of a path is truncated
  basePath=
